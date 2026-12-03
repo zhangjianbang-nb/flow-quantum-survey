@@ -2,8 +2,7 @@
 
 > 一次同时覆盖 **AI for Quantum** 与 **Quantum for AI** 的文献调研：从随机量子化与扩散过程的定理级对应，到量子态生成、电路合成、纠错解码，再到量子硬件上的扩散/流模型与生成量子优势。
 
-- **在线报告**：<https://zhangjianbang-nb.github.io/flow-quantum-survey/>
-- **PDF（68 页 / 19 MB）**：[REPORT_QUANTUM.pdf](REPORT_QUANTUM.pdf)
+- **在线网页版（推荐阅读）**：<https://zhangjianbang-nb.github.io/flow-quantum-survey/>
 - **单文件离线版（图片内嵌）**：[REPORT_QUANTUM_standalone.html](REPORT_QUANTUM_standalone.html)
 
 ## 内容规模
@@ -30,7 +29,7 @@
 .
 ├── index.html                     # GitHub Pages 入口（响应式 + PDF 悬浮按钮）
 ├── REPORT_QUANTUM.html            # 打印版报告（A4 分页 CSS）
-├── REPORT_QUANTUM.pdf             # 正式 PDF（68 页）
+├── REPORT_QUANTUM.pdf             # PDF 存档（可选；网页阅读优先）
 ├── REPORT_QUANTUM_standalone.html # 单文件离线版（76 图 base64 内嵌）
 ├── figures/                       # 论文原文插图 + manifest.json
 ├── data/                          # 结构化数据：deep_final / quick_final / glossary / survey_body
@@ -47,9 +46,9 @@
 # 1. 重建 HTML / 站点入口 / 单文件版
 python3 scripts/build_report.py
 python3 scripts/build_site.py
-# 2. 打印 PDF（需要 chromium）
+# 2.（可选）打印 PDF 存档，需要 chromium
 chromium --headless --print-to-pdf=REPORT_QUANTUM.pdf --no-pdf-header-footer index.html
-python3 scripts/build_site.py            # 更新 PDF 页数标签
+python3 scripts/build_site.py
 python3 scripts/build_standalone.py
 # 3. 程序化验收（21 项断言）
 python3 scripts/verify_report.py

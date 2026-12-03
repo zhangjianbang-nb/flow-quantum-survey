@@ -125,7 +125,8 @@ def main():
     check("37 glossary rows", n_gloss == len(GLOSSARY),
           f"rows={n_gloss} expected={len(GLOSSARY)}")
     check("survey sections s0-s7", all(f'id="s{i}"' in h for i in range(8)))
-    check("index.html exists with pdf pill", INDEX.exists() and "pdf-pill" in INDEX.read_text(encoding="utf-8"))
+    check("index.html exists with 39 cards",
+          INDEX.exists() and INDEX.read_text(encoding="utf-8").count('<article class="card"') == len(DEEP))
     check("standalone exists and self-contained",
           STANDALONE.exists() and 'src="figures/' not in STANDALONE.read_text(encoding="utf-8"))
 

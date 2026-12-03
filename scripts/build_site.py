@@ -78,8 +78,8 @@ def main():
     if 'rel="icon"' not in h:
         h = h.replace("</title>", "</title>"
                       f'<link rel="icon" href="{FAVICON}">', 1)
-    pill = PILL_TMPL.format(pdf=PDF, label=pdf_label())
-    h = h.replace("</body>", pill + "</body>", 1)
+    # 在线网页版：不挂 PDF 下载按钮（用户要求只看网页）
+    h = h.replace("</body>", "</body>", 1)
     OUT.write_text(h, encoding="utf-8")
     print("wrote", OUT.name, len(h), "bytes")
 
