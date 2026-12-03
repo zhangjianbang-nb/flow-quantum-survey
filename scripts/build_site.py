@@ -71,6 +71,24 @@ def wrap_wide_tables(h: str) -> str:
     return h
 
 
+MOBILE_CSS = """
+<style>
+/* mobile-only layout fixes (screen); print untouched */
+@media screen and (max-width:640px){
+  .wrap{padding:16px 12px 76px}
+  .cover{padding:34px 22px 28px;min-height:auto}
+  .cover h1{font-size:27px}
+  .cover .stat{min-width:calc(50% - 6px);padding:10px 14px}
+  .cover .cover-date{position:static;margin:0 0 14px;font-size:11.5px}
+  .cover .kicker{font-size:10.5px;letter-spacing:.18em;margin-bottom:14px}
+  .tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .tscroll table{min-width:760px}
+  .figs figure{flex:1 1 100%;max-width:100%}
+}
+</style>
+"""
+
+
 def main():
     h = SRC.read_text(encoding="utf-8")
     assert "</body>" in h
@@ -78,8 +96,8 @@ def main():
     if 'rel="icon"' not in h:
         h = h.replace("</title>", "</title>"
                       f'<link rel="icon" href="{FAVICON}">', 1)
-    # 在线网页版：不挂 PDF 下载按钮（用户要求只看网页）
-    h = h.replace("</body>", "</body>", 1)
+    # 在线网页版：不挂 PDF 下载按钮，但保留移动端适配
+    h = h.replace("</body>", MOBILE_CSS + "</body>", 1)
     OUT.write_text(h, encoding="utf-8")
     print("wrote", OUT.name, len(h), "bytes")
 
