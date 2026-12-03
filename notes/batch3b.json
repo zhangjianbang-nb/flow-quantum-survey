@@ -1,0 +1,70 @@
+{
+ "notes": [
+  {
+   "id": "2404.06336",
+   "title": "Quantum State Generation with Structure-Preserving Diffusion Model",
+   "title_zh": "结构保持扩散模型生成量子态：镜像扩散 + 冯·诺依曼熵",
+   "inst": "Georgia Institute of Technology / California Institute of Technology",
+   "year": 2024,
+   "venue": "预印本（2024-04，v2 2024-05）",
+   "category": "T2-states",
+   "importance": 8,
+   "one_line": "首个针对量子混态的扩散生成模型：用镜像扩散（mirror diffusion）把半正定锥约束硬编码进去，生成严格 Hermitian、半正定、迹一的密度矩阵，并能条件生成训练中未见的纠缠层级。",
+   "core_idea": "密度矩阵的三重约束里，Hermitian 用上三角表示、迹一用归一化即可；最难的是半正定性——它是凸约束，正好可用镜像扩散：设计一个基于冯·诺依曼熵的镜像映射，把欧氏空间的无约束扩散映到半正定锥上，使生成样本严格落在物理可行域内。",
+   "problem": "通用扩散/生成模型对密度矩阵建模时，即使训练数据全部合法，生成样本也可能违反半正定或迹一约束，产出非物理的「量子态」。",
+   "method": [
+    "把密度矩阵写成上三角参数化（保证 Hermitian），生成后除以迹（保证迹一）",
+    "半正定约束用镜像扩散处理：构造基于冯·诺依曼熵的镜像映射，在镜像空间做标准扩散，再映回 PSD 锥",
+    "推导复数、多变量版本的镜像扩散理论（原 MDM 只处理实值单变量）",
+    "无条件生成：4 比特混态、三个纠缠层级混合的数据集",
+    "条件生成：classifier-free guidance，按纠缠层级标签生成，包括训练中未见的层级"
+   ],
+   "training": "标准去噪扩散目标在镜像空间训练；合成数据集：4 比特混态（乘积态、两两纠缠、GHZ 型等三类标签）。",
+   "data": "物理合成数据：4 比特量子混态，三个纠缠等级（乘积态 / 两两纠缠 / 多体纠缠）。",
+   "results": "生成样本严格满足三重结构约束；无条件生成分布与训练集一致；条件生成可按标签产出对应纠缠层级，并能生成训练中未出现的纠缠程度。",
+   "limitations": "(1) 合成数据、4 比特小规模；(2) 无既有方法可比（自称首个），评估以统计/物理指标为主；(3) 镜像映射的数值稳定性与高维扩展未验证。",
+   "related": "2607.00301、2607.21584、2611.19838、2305.16540",
+   "open_source": "未提供",
+   "authors": ["Yuchen Zhu", "Tianrong Chen", "Evangelos A. Theodorou", "Xie Chen", "Molei Tao"],
+   "published": "2024-04-09T00:00:00Z",
+   "comment": "",
+   "journal_ref": "",
+   "abstract": "This article considers the generative modeling of the (mixed) states of quantum systems, and an approach based on denoising diffusion model is proposed. The key contribution is an algorithmic innovation that respects the physical nature of quantum states. More precisely, the commonly used density matrix representation of mixed-state has to be complex-valued Hermitian, positive semi-definite, and trace one. Generic diffusion models, or other generative methods, may not be able to generate data that strictly satisfy these structural constraints, even if all training data do. To develop a machine learning algorithm that has physics hard-wired in, we leverage mirror diffusion and borrow the physical notion of von Neumann entropy to design a new map, for enabling strict structure-preserving generation. Both unconditional generation and conditional generation via classifier-free guidance are experimentally demonstrated efficacious, the latter enabling the design of new quantum states when generated on unseen labels.",
+   "arxiv_url": "https://arxiv.org/abs/2404.06336",
+   "pdf_url": "https://arxiv.org/pdf/2404.06336"
+  },
+  {
+   "id": "2501.16380",
+   "title": "UDiTQC: U-Net-Style Diffusion Transformer for Quantum Circuit Synthesis",
+   "title_zh": "UDiTQC：U 形扩散 Transformer 做量子电路合成",
+   "inst": "Beihang University / Peking University",
+   "year": 2025,
+   "venue": "预印本（2025-01，ICML 格式）",
+   "category": "T3-circuits",
+   "importance": 7,
+   "one_line": "把 U-Net 的多尺度特征提取与 Transformer 的全局上下文建模合成 U 形扩散 Transformer，在纠缠生成与酉编译两任务上稳定超过 U-Net 基线，并支持掩码/编辑。",
+   "core_idea": "电路合成扩散模型的骨干网络决定表达力与效率：U-Net 局部感受野强但全局上下文弱，Transformer 反之。UDiT 用 U 形结构串联 Transformer block，在下采样/上采样间保留多尺度信息，同时用注意力建模整条电路的长程依赖。",
+   "problem": "此前基于 U-Net 的电路合成扩散模型计算效率低、难以建模全局上下文，限制了大电路与复杂酉的合成质量。",
+   "method": [
+    "电路编码为二维张量（门类型 + 参数 + 时间/量子比特位置），嵌入连续空间",
+    "UDiT 骨干：U 形编码器-解码器，每个层级用 Transformer block，跳跃连接保留多尺度特征",
+    "条件嵌入：SRV（纠缠目标）或门集（编译目标）作为类标签嵌入；酉编译另训一个酉编码器",
+    "扩散训练与反向采样，支持掩码（固定部分门）与编辑（局部改电路）",
+    "任务：纠缠生成（3–10 比特，SRV 目标）与酉编译（不同比特数/深度/门集）"
+   ],
+   "training": "标准去噪扩散（噪声预测）；条件为类标签嵌入；酉编码器与 UDiT 联合训练。",
+   "data": "随机 H/CNOT 电路数据集（3–10 比特）+ 目标酉矩阵数据集；合成数据。",
+   "results": "两任务上一致优于 U-Net 扩散基线（训练速度、平均精度、纠缠生成精度）；支持掩码/编辑满足物理约束。",
+   "limitations": "(1) 仍在离散门集上演示，未含连续参数（对比同期多模态工作）；(2) 电路规模 ≤10 比特；(3) 训练数据合成、未上真实硬件噪声闭环。",
+   "related": "2311.02041、2506.01666、2505.20863、2610.25213",
+   "open_source": "未提供",
+   "authors": ["Zhiwei Chen", "Hao Tang"],
+   "published": "2025-01-24T00:00:00Z",
+   "comment": "",
+   "journal_ref": "",
+   "abstract": "Quantum computing is a transformative technology with wide-ranging applications, and efficient quantum circuit generation is crucial for unlocking its full potential. Current diffusion model approaches based on U-Net architectures, while promising, encounter challenges related to computational efficiency and modeling global context. To address these issues, we propose UDiT,a novel U-Net-style Diffusion Transformer architecture, which combines U-Net's strengths in multi-scale feature extraction with the Transformer's ability to model global context. We demonstrate the framework's effectiveness on two tasks: entanglement generation and unitary compilation, where UDiTQC consistently outperforms existing methods. Additionally, our framework supports tasks such as masking and editing circuits to meet specific physical property requirements. This dual advancement, improving quantum circuit synthesis and refining generative model architectures, marks a significant milestone in the convergence of quantum computing and machine learning research.",
+   "arxiv_url": "https://arxiv.org/abs/2501.16380",
+   "pdf_url": "https://arxiv.org/pdf/2501.16380"
+  }
+ ]
+}

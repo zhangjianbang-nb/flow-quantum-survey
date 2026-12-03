@@ -1,0 +1,37 @@
+{
+ "notes": [
+  {
+   "id": "2509.09033",
+   "title": "Generative quantum advantage for classical and quantum problems",
+   "title_zh": "生成量子优势：经典与量子问题上的可证明超越",
+   "inst": "Google Quantum AI / California Institute of Technology / Purdue University",
+   "year": 2025,
+   "venue": "预印本（2025-09，Nature 投稿）",
+   "category": "T4-quantum-hardware",
+   "importance": 10,
+   "one_line": "构造了一族「经典不可模拟、可高效训练、无贫瘠高原/局部极小、能学生成经典够不着的分布」的生成量子模型，在 68 qubit 超导处理器上完成「学习+采样」双双超越经典——首个完整证据链的生成量子优势。",
+   "core_idea": "此前 beyond-classical 量子实验能采样经典难分布，但「学不会」——复杂度阻碍训练。本文用注入式深度量子神经网络（IDQNN）：数据以乘积态注入、经参数化线路演化、测量输出；损失函数设计使训练只需估计常数个参数（经典影子即可），优化空间维度恒定 → 无贫瘠高原、局部极小数为常数。模型族本身经典不可模拟，于是「可训 + 难模拟」同时成立。",
+   "problem": "生成量子优势（量子计算机学习并生成输出显著优于经典）一直未实现：难模拟的分布学不动，能学的又经典可模拟。",
+   "method": [
+    "IDQNN：数据注入（乘积态编码）+ 参数化演化 + 测量，构成生成模型族",
+    "损失函数设计使训练仅需经典影子估计常数个期望值 → 训练高效",
+    "理论：优化空间维度恒定 → 无贫瘠高原、局部极小数量为常数；模型族经典不可模拟",
+    "实验一：学习经典难概率分布（(2+1)D 注入式模型，68 qubit，深度 d=12），与 Transformer/XGBoost 对比",
+    "实验二：学习量子线路做加速物理模拟（局部反演缝合构造学习信道）"
+   ],
+   "training": "经典影子 + 贝叶斯优化/局部搜索训练（常数维优化空间）；68 qubit 超导处理器执行。",
+   "data": "合成经典难分布（由理想参数 β 生成）+ 量子模拟任务目标；经典基线 Transformer/XGBoost。",
+   "results": "68 qubit 上两类任务均实现学习与采样超越经典基线；训练无贫瘠高原、无局部极小增殖；建立首个完整生成量子优势证据链（可训练 + 难模拟 + 学得动）。",
+   "limitations": "(1) 优势针对特定构造的分布族，非通用数据；(2) 实验规模 68 qubit，扩展性与噪声影响待评估；(3) 与最强经典模型（大规模 Transformer）的对比受算力预算限制。",
+   "related": "2503.02934、2606.28483、2609.23050、2310.05866",
+   "open_source": "未提供",
+   "authors": ["Hsin-Yuan Huang", "Michael Broughton", "Norhan Eassa", "Hartmut Neven", "Ryan Babbush", "Jarrod R. McClean"],
+   "published": "2025-09-10T00:00:00Z",
+   "comment": "",
+   "journal_ref": "",
+   "abstract": "Recent breakthroughs in generative machine learning, powered by massive computational resources, have demonstrated unprecedented human-like capabilities. While beyond-classical quantum experiments can generate samples from classically intractable distributions, their complexity has thwarted all efforts toward efficient learning. This challenge has hindered demonstrations of generative quantum advantage: the ability of quantum computers to learn and generate desired outputs substantially better than classical computers. We resolve this challenge by introducing families of generative quantum models that are hard to simulate classically, are efficiently trainable, exhibit no barren plateaus or proliferating local minima, and can learn to generate distributions beyond the reach of classical computers. Using a $68$-qubit superconducting quantum processor, we demonstrate these capabilities in two scenarios: learning classically intractable probability distributions and learning quantum circuits for accelerated physical simulation. Our results establish that both learning and sampling can be performed efficiently in the beyond-classical regime, opening new possibilities for quantum-enhanced generative models with provable advantage.",
+   "arxiv_url": "https://arxiv.org/abs/2509.09033",
+   "pdf_url": "https://arxiv.org/pdf/2509.09033"
+  }
+ ]
+}

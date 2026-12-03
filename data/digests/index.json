@@ -1,0 +1,236 @@
+[
+ {
+  "id": "2309.17082",
+  "title": "Diffusion Models as Stochastic Quantization in Lattice Field Theory",
+  "pages": 31,
+  "digest_chars": 10578
+ },
+ {
+  "id": "2311.03578",
+  "title": "Generative Diffusion Models for Lattice Field Theory",
+  "pages": 6,
+  "digest_chars": 11214
+ },
+ {
+  "id": "2411.11297",
+  "title": "Stochastic quantization and diffusion models",
+  "pages": 10,
+  "digest_chars": 12324
+ },
+ {
+  "id": "2603.10761",
+  "title": "From path integral quantization to stochastic quantization: a pedestrian's journey",
+  "pages": 48,
+  "digest_chars": 9467
+ },
+ {
+  "id": "2403.11262",
+  "title": "Understanding Diffusion Models by Feynman's Path Integral",
+  "pages": 27,
+  "digest_chars": 12068
+ },
+ {
+  "id": "2503.05886",
+  "title": "Quantum Schrodinger bridges: large deviations and time-symmetric ensembles",
+  "pages": 13,
+  "digest_chars": 10960
+ },
+ {
+  "id": "2608.21700",
+  "title": "Scalable quantum simulation of continuous-time generative models via tensor networks",
+  "pages": 33,
+  "digest_chars": 13550
+ },
+ {
+  "id": "2505.10553",
+  "title": "Flowing Through Hilbert Space: Quantum-Enhanced Generative Models for Lattice Field Theory",
+  "pages": 7,
+  "digest_chars": 10955
+ },
+ {
+  "id": "2305.16540",
+  "title": "A Score-Based Model for Learning Neural Wavefunctions",
+  "pages": 18,
+  "digest_chars": 13377
+ },
+ {
+  "id": "2404.06336",
+  "title": "Quantum State Generation with Structure-Preserving Diffusion Model",
+  "pages": 24,
+  "digest_chars": 14313
+ },
+ {
+  "id": "2406.02451",
+  "title": "Quantum states from normalizing flows",
+  "pages": 7,
+  "digest_chars": 13027
+ },
+ {
+  "id": "2607.00301",
+  "title": "Generative Modeling of Quantum Distribution with Functional Flow Matching",
+  "pages": 4,
+  "digest_chars": 12012
+ },
+ {
+  "id": "2607.21584",
+  "title": "Flow-based Phase-space Tomography of Continuous-variable Quantum States",
+  "pages": 14,
+  "digest_chars": 13128
+ },
+ {
+  "id": "2611.19838",
+  "title": "Quantum state tomography with measurement-conditioned diffusion models",
+  "pages": 24,
+  "digest_chars": 12282
+ },
+ {
+  "id": "2606.03848",
+  "title": "Generating quantum ensembles via reverse-time quantum diffusions",
+  "pages": 22,
+  "digest_chars": 10813
+ },
+ {
+  "id": "2604.21210",
+  "title": "The Feedback Hamiltonian is the Score Function: A Diffusion-Model Framework for Quantum Trajectory Reversal",
+  "pages": 14,
+  "digest_chars": 12694
+ },
+ {
+  "id": "2311.02041",
+  "title": "Quantum circuit synthesis with diffusion models",
+  "pages": 14,
+  "digest_chars": 12165
+ },
+ {
+  "id": "2501.16380",
+  "title": "UDiTQC: U-Net-Style Diffusion Transformer for Quantum Circuit Synthesis",
+  "pages": 15,
+  "digest_chars": 10604
+ },
+ {
+  "id": "2506.01666",
+  "title": "Synthesis of discrete-continuous quantum circuits with multimodal diffusion models",
+  "pages": 38,
+  "digest_chars": 13219
+ },
+ {
+  "id": "2505.20863",
+  "title": "Leveraging Diffusion Models for Parameterized Quantum Circuit Generation",
+  "pages": 7,
+  "digest_chars": 13627
+ },
+ {
+  "id": "2606.29636",
+  "title": "Lie Group Diffusion Models for Hardware-Aware Quantum Circuit Synthesis",
+  "pages": 14,
+  "digest_chars": 14000
+ },
+ {
+  "id": "2604.24640",
+  "title": "DiffQEC: A versatile diffusion model for quantum error correction",
+  "pages": 15,
+  "digest_chars": 12533
+ },
+ {
+  "id": "2610.25213",
+  "title": "LiftDiff: Guided Discrete Diffusion for Quantum Code Construction",
+  "pages": 15,
+  "digest_chars": 12168
+ },
+ {
+  "id": "2310.05866",
+  "title": "Generative quantum machine learning via denoising diffusion probabilistic models",
+  "pages": 15,
+  "digest_chars": 12328
+ },
+ {
+  "id": "2401.07049",
+  "title": "Quantum Denoising Diffusion Models",
+  "pages": 13,
+  "digest_chars": 13593
+ },
+ {
+  "id": "2401.07039",
+  "title": "Quantum Generative Diffusion Model: A Fully Quantum-Mechanical Model for Generating Quantum State Ensemble",
+  "pages": 31,
+  "digest_chars": 14082
+ },
+ {
+  "id": "2311.15444",
+  "title": "Quantum Diffusion Models",
+  "pages": 20,
+  "digest_chars": 10624
+ },
+ {
+  "id": "2411.15973",
+  "title": "Enhancing Quantum Diffusion Models with Pairwise Bell State Entanglement",
+  "pages": 16,
+  "digest_chars": 13458
+ },
+ {
+  "id": "2509.17569",
+  "title": "Conditioning in Generative Quantum Denoising Diffusion Models",
+  "pages": 17,
+  "digest_chars": 11938
+ },
+ {
+  "id": "2505.22193",
+  "title": "Physics-inspired Generative AI models via real hardware-based noisy quantum diffusion",
+  "pages": 20,
+  "digest_chars": 12089
+ },
+ {
+  "id": "2609.02186",
+  "title": "Quantum MeanFlow: single-shot generative sampling on NISQ hardware",
+  "pages": 17,
+  "digest_chars": 13486
+ },
+ {
+  "id": "2609.14019",
+  "title": "Conditional Quantum Flow Matching for Data-Scarce Physiological Signal Augmentation",
+  "pages": 5,
+  "digest_chars": 11994
+ },
+ {
+  "id": "2508.08799",
+  "title": "Measurement-Based Quantum Diffusion Models",
+  "pages": 36,
+  "digest_chars": 11738
+ },
+ {
+  "id": "2602.03405",
+  "title": "Enhancing Quantum Diffusion Models for Complex Image Generation",
+  "pages": 21,
+  "digest_chars": 10905
+ },
+ {
+  "id": "2603.00233",
+  "title": "Scaling Quantum Machine Learning without Tricks: Full-Resolution and Diverse Image Generation",
+  "pages": 29,
+  "digest_chars": 14016
+ },
+ {
+  "id": "2609.23050",
+  "title": "Quantum Generative Modeling with a Coherent Memory, Exact Training and a Memory-Dimension Advantage",
+  "pages": 19,
+  "digest_chars": 11243
+ },
+ {
+  "id": "2606.28483",
+  "title": "Quantum Fourier Generative Models Trainable at Large Scale",
+  "pages": 33,
+  "digest_chars": 12767
+ },
+ {
+  "id": "2503.02934",
+  "title": "Train on classical, deploy on quantum: scaling generative quantum machine learning to a thousand qubits",
+  "pages": 50,
+  "digest_chars": 13465
+ },
+ {
+  "id": "2509.09033",
+  "title": "Generative quantum advantage for classical and quantum problems",
+  "pages": 49,
+  "digest_chars": 13659
+ }
+]

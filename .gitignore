@@ -1,0 +1,16 @@
+# 论文 PDF 原件不入库（135 MB，可用 scripts/download_pdfs.py 重新拉取）
+pdfs/
+
+# 验收临时产物
+tmp_pages/
+tmp_sheet/
+*.jpg
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 本机工具与凭据
+.gh-token*
+*.log
+.DS_Store

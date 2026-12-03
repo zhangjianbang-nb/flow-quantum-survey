@@ -1,0 +1,1144 @@
+{
+ "figures": [
+  {
+   "id": "2309.17082",
+   "fig": 1,
+   "page": 6,
+   "png": "2309.17082_fig1.png",
+   "w": 1200,
+   "h": 664,
+   "bbox": [
+    6,
+    434.5,
+    589.3,
+    692.8
+   ],
+   "caption": "Figure 1: Sketch of a Langevin simulation. Each line represents a different trajectory, evolving from an initial state at τ = 0 to one at a later time, T . The initial configuratio"
+  },
+  {
+   "id": "2309.17082",
+   "fig": 2,
+   "page": 8,
+   "png": "2309.17082_fig2.png",
+   "w": 1201,
+   "h": 623,
+   "bbox": [
+    6,
+    0,
+    589.3,
+    314.1
+   ],
+   "caption": "Figure 2: A sketch of the forward diffusion process (left panel) and the reverse denoising process (right panel). The two stochastic processes are described by two stochastic diffe"
+  },
+  {
+   "id": "2311.03578",
+   "fig": 1,
+   "page": 2,
+   "png": "2311.03578_fig1.png",
+   "w": 1115,
+   "h": 401,
+   "bbox": [
+    101.7,
+    381.8,
+    511.7,
+    548.5
+   ],
+   "caption": "Figure 1: A sketch of the forward diffusion process (upper arrows) and the reverse denoising process (bottom arrows). The two stochastic processes are described by two stochastic d"
+  },
+  {
+   "id": "2311.03578",
+   "fig": 2,
+   "page": 4,
+   "png": "2311.03578_fig2.png",
+   "w": 1112,
+   "h": 910,
+   "bbox": [
+    102.0,
+    0,
+    510.7,
+    409.8
+   ],
+   "caption": "Figure 2: (Upper panel) The flow of the effective action, S DM (ϕ, τ ), for various values of time 0 ≤ τ ≤ T = 1 during the stochastic process, learned by the diffusion model as a "
+  },
+  {
+   "id": "2411.11297",
+   "fig": 1,
+   "page": 3,
+   "png": "2411.11297_fig1.png",
+   "w": 699,
+   "h": 642,
+   "bbox": [
+    42.6,
+    0,
+    298.7,
+    272.8
+   ],
+   "caption": "Fig. 1. Randomly sampled 4000 points according to the given p 0 (x) with a = −4 and b = 1 that is shown by the solid line. The histogram is plotted from x = −2 to +2 with the bin s"
+  },
+  {
+   "id": "2411.11297",
+   "fig": 2,
+   "page": 4,
+   "png": "2411.11297_fig2.png",
+   "w": 699,
+   "h": 602,
+   "bbox": [
+    42.6,
+    0,
+    298.7,
+    258.2
+   ],
+   "caption": "Fig. 2. Trained score functions at t = t 0 , 0.1, 0.2, respectively, with the exact answer, ∂ x ln p 0 (x) = −2ax − 4bx 3 , overlaid by the dashed line."
+  },
+  {
+   "id": "2603.10761",
+   "fig": 1,
+   "page": 8,
+   "png": "2603.10761_fig1.png",
+   "w": 1340,
+   "h": 624,
+   "bbox": [
+    6,
+    274.7,
+    606.0,
+    517.0
+   ],
+   "caption": "Figure 1: A combinatorial map with half-edges D = {r, v 1 , v 2 , v 3 , v 4 , w 1 , w 2 , w 3 , u 1 , u 2 }, root r, and permutations, written in cycle notation, σ = (r)(v 1 v 2 v "
+  },
+  {
+   "id": "2603.10761",
+   "fig": 2,
+   "page": 10,
+   "png": "2603.10761_fig2.png",
+   "w": 984,
+   "h": 278,
+   "bbox": [
+    124.2,
+    0,
+    487.8,
+    168.0
+   ],
+   "caption": "Figure 2: Unlabeled rooted map corresponding to the map in Fig. 1."
+  },
+  {
+   "id": "2403.11262",
+   "fig": 1,
+   "page": 2,
+   "png": "2403.11262_fig1.png",
+   "w": 672,
+   "h": 939,
+   "bbox": [
+    48.9,
+    0,
+    295.4,
+    388.1
+   ],
+   "caption": "Figure 1. Schematic of the path integral formulation of diffusion models."
+  },
+  {
+   "id": "2403.11262",
+   "fig": 2,
+   "page": 5,
+   "png": "2403.11262_fig2.png",
+   "w": 672,
+   "h": 616,
+   "bbox": [
+    48.9,
+    0,
+    295.4,
+    269.8
+   ],
+   "caption": "Figure 2. Gray dots: training data. Colored lines: generative trajectories based on Eq. (9) for different noise levels h from the identical initial vector x T shown by ×."
+  },
+  {
+   "id": "2503.05886",
+   "fig": 1,
+   "page": 3,
+   "png": "2503.05886_fig1.png",
+   "w": 744,
+   "h": 350,
+   "bbox": [
+    174.0,
+    0,
+    442.1,
+    178.7
+   ],
+   "caption": "FIG. 1. Quantum analog of Schrödinger’s 1931 bridge problem."
+  },
+  {
+   "id": "2503.05886",
+   "fig": 2,
+   "page": 11,
+   "png": "2503.05886_fig2.png",
+   "w": 691,
+   "h": 591,
+   "bbox": [
+    311.0,
+    0,
+    568.1,
+    242.3
+   ],
+   "caption": "FIG. 2. Probability P τ (z ′ ) of measuring z ′ ∈ {0, 1} at differ- ent times τ . The inferred most likely probability is plotted in solid, while the dashed line captures the prior"
+  },
+  {
+   "id": "2608.21700",
+   "fig": 1,
+   "page": 2,
+   "png": "2608.21700_fig1.png",
+   "w": 1264,
+   "h": 1134,
+   "bbox": [
+    6,
+    0,
+    589.3,
+    489.9
+   ],
+   "caption": "Fig. 1 Wavefunction flows and their tensor network realization. (a) A Gaussian source wavefunction Ψ 0 is evolved R through an intermediate state Ψ t into a target Ψ T via the Trot"
+  },
+  {
+   "id": "2608.21700",
+   "fig": 2,
+   "page": 4,
+   "png": "2608.21700_fig2.png",
+   "w": 1266,
+   "h": 795,
+   "bbox": [
+    6,
+    0,
+    589.3,
+    361.7
+   ],
+   "caption": "Fig. 2 Dense-grid wavefunction evolution at N =64 across generation time for the two-dimensional Swiss roll target. Top row: the wavefunction Ψ t visualized by hue = arg Ψ t and br"
+  },
+  {
+   "id": "2505.10553",
+   "fig": 1,
+   "page": 3,
+   "png": "2505.10553_fig1.png",
+   "w": 719,
+   "h": 708,
+   "bbox": [
+    43.0,
+    193.8,
+    306.0,
+    459.8
+   ],
+   "caption": "Fig. 1: Schematic of the HQCNF model. The input 8 × 8 lattice field configuration is split into two components, which are processed by the classical part of the model using affine "
+  },
+  {
+   "id": "2505.10553",
+   "fig": 2,
+   "page": 4,
+   "png": "2505.10553_fig2.png",
+   "w": 708,
+   "h": 623,
+   "bbox": [
+    43.0,
+    0,
+    306.0,
+    276.6
+   ],
+   "caption": "Fig. 2: Comparison between lattice field configurations sam- pled directly from the prior distribution (left) and those gen- erated after training the hybrid quantum-classical norm"
+  },
+  {
+   "id": "2305.16540",
+   "fig": 1,
+   "page": 4,
+   "png": "2305.16540_fig1.png",
+   "w": 1110,
+   "h": 620,
+   "bbox": [
+    101.6,
+    0,
+    510.0,
+    300.1
+   ],
+   "caption": "Figure 1: Comparison between the pipeline of VMC and our proposed DiffVMC. In VMC, the wavefunction is explicitly modeled with a neural network, who directly outputs the wavefuncti"
+  },
+  {
+   "id": "2305.16540",
+   "fig": 4,
+   "page": 8,
+   "png": "2305.16540_fig4.png",
+   "w": 1113,
+   "h": 519,
+   "bbox": [
+    102.0,
+    0,
+    510.0,
+    264.1
+   ],
+   "caption": "Figure 4: Train energies for bosons and fermions in 2d quantum harmonic trap. N is the number of particles. All runs converge correctly to ground states, despite slight fluctuation"
+  },
+  {
+   "id": "2404.06336",
+   "fig": 1,
+   "page": 2,
+   "png": "2404.06336_fig1.png",
+   "w": 1114,
+   "h": 543,
+   "bbox": [
+    102.0,
+    0,
+    511.7,
+    271.1
+   ],
+   "caption": "Figure 1: Structure-Preserving Diffusion Model (SPDM) is the first diffusion-based method for quantum state generation. It hard codes physical knowledge into the generative models "
+  },
+  {
+   "id": "2404.06336",
+   "fig": 2,
+   "page": 7,
+   "png": "2404.06336_fig2.png",
+   "w": 1112,
+   "h": 401,
+   "bbox": [
+    102.0,
+    0,
+    510.7,
+    220.7
+   ],
+   "caption": "Figure 2: Unconditional generation of the mixture of three classes of quantum states. Each figure shows an observable for comparison between unconditionally generated samples and i"
+  },
+  {
+   "id": "2406.02451",
+   "fig": 1,
+   "page": 3,
+   "png": "2406.02451_fig1.png",
+   "w": 691,
+   "h": 821,
+   "bbox": [
+    311.0,
+    0,
+    568.1,
+    324.9
+   ],
+   "caption": "FIG. 1. Estimating the ground-state energy of the Hamilto- nian in Eq. (12) via QuantumNVP, as a function of coupling strength g 2 . In black are shown Monte Carlo estimates of the"
+  },
+  {
+   "id": "2406.02451",
+   "fig": 2,
+   "page": 4,
+   "png": "2406.02451_fig2.png",
+   "w": 691,
+   "h": 705,
+   "bbox": [
+    311.0,
+    0,
+    568.1,
+    283.1
+   ],
+   "caption": "FIG. 2. The differential probability of finding the particle at x, after time evolution. The Hamiltonian as in Eq. (19), and the initial state is given by Eq. (20). Results from th"
+  },
+  {
+   "id": "2607.00301",
+   "fig": 1,
+   "page": 1,
+   "png": "2607.00301_fig1.png",
+   "w": 683,
+   "h": 649,
+   "bbox": [
+    300.9,
+    173.7,
+    612.0,
+    427.6
+   ],
+   "caption": "Figure 1. Overall procedure of QFM. We bypass the direct learn- ∂ϕ t −1 −1 [ϕ t ] * p function ing of quantum states by converting them into p spin Wigner t (x) = 0 (x) = p 0 (ϕ t "
+  },
+  {
+   "id": "2607.00301",
+   "fig": 2,
+   "page": 2,
+   "png": "2607.00301_fig2.png",
+   "w": 665,
+   "h": 982,
+   "bbox": [
+    48.4,
+    59.0,
+    297.0,
+    420.6
+   ],
+   "caption": "Figure 2. An Example of two-qubit product states ρ 1 , ρ 2 (top) and two-qubit maximally entangled states σ 1 , σ 2 (bottom), in both density matrix (left) and spin Wigner function"
+  },
+  {
+   "id": "2607.21584",
+   "fig": 1,
+   "page": 2,
+   "png": "2607.21584_fig1.png",
+   "w": 1421,
+   "h": 613,
+   "bbox": [
+    6,
+    0,
+    606.0,
+    249.8
+   ],
+   "caption": "FIG. 1. Schematic of QST-QFlow (left) and QST-WFlow (right) tomography for bosonic quantum systems. An experimental state is modeled through a normalizing-flow representation of ei"
+  },
+  {
+   "id": "2607.21584",
+   "fig": 2,
+   "page": 4,
+   "png": "2607.21584_fig2.png",
+   "w": 690,
+   "h": 674,
+   "bbox": [
+    48.0,
+    0,
+    305.1,
+    297.2
+   ],
+   "caption": "FIG. 2. Q- and Wigner-function tomography of five single- mode continuous-variable quantum states."
+  },
+  {
+   "id": "2611.19838",
+   "fig": 1,
+   "page": 2,
+   "png": "2611.19838_fig1.png",
+   "w": 1422,
+   "h": 481,
+   "bbox": [
+    6,
+    0,
+    606.0,
+    208.8
+   ],
+   "caption": "FIG. 1. Overview of the state reconstruction task. The shaded blocks show the simulated preparation and measurement used to generate the data sets. Preparation noise E maps the inp"
+  },
+  {
+   "id": "2611.19838",
+   "fig": 2,
+   "page": 3,
+   "png": "2611.19838_fig2.png",
+   "w": 1422,
+   "h": 1586,
+   "bbox": [
+    6,
+    3.1,
+    606.0,
+    600.9
+   ],
+   "caption": "FIG. 2. Measurement-conditioned diffusion for quantum state reconstruction. (a) The denoising map takes observable-value 1 denote measurement or shot-count paths, orange dash-dotte"
+  },
+  {
+   "id": "2606.03848",
+   "fig": 1,
+   "page": 1,
+   "png": "2606.03848_fig1.png",
+   "w": 691,
+   "h": 1070,
+   "bbox": [
+    311.0,
+    258.6,
+    568.1,
+    661.3
+   ],
+   "caption": "FIG. 1: (a) Forward (noising) dynamics for the 2-level example for samples from an initial measure over pure states µ 0 (ψ) corresponding to a great circle on the Bloch sphere. Und"
+  },
+  {
+   "id": "2606.03848",
+   "fig": 2,
+   "page": 4,
+   "png": "2606.03848_fig2.png",
+   "w": 680,
+   "h": 680,
+   "bbox": [
+    48.0,
+    0,
+    301.2,
+    299.7
+   ],
+   "caption": "FIG. 2: Average norm of the reverse Hamiltonian in Eq. (20) as a function of denoising time in the two-level example, for several variational cut-offs ℓ max . Inset: Wasserstein di"
+  },
+  {
+   "id": "2311.02041",
+   "fig": 1,
+   "page": 2,
+   "png": "2311.02041_fig1.png",
+   "w": 1422,
+   "h": 847,
+   "bbox": [
+    6,
+    0,
+    589.3,
+    334.2
+   ],
+   "caption": "Figure 1. Quantum circuit generation pipeline summary. (a) Quantum circuits are encoded in a three dimensional tensor, where each gate is encoded as a continuous vector of certain "
+  },
+  {
+   "id": "2311.02041",
+   "fig": 2,
+   "page": 3,
+   "png": "2311.02041_fig2.png",
+   "w": 693,
+   "h": 1665,
+   "bbox": [
+    311.0,
+    0,
+    568.1,
+    628.6
+   ],
+   "caption": "Figure 2. Entanglement generation. (a) Model accuracy vs. the number of entangled qubits, for circuits of different qubits number. (b) Confusion matrix comparing, in each row and c"
+  },
+  {
+   "id": "2501.16380",
+   "fig": 1,
+   "page": 3,
+   "png": "2501.16380_fig1.png",
+   "w": 1363,
+   "h": 635,
+   "bbox": [
+    6,
+    59.0,
+    606.0,
+    302.9
+   ],
+   "caption": "Figure 1. The U-Net-Style Diffusion Transformer (UDiT) architecture: (a) The overall structure of UDiT is similar to DiT, but replaces the connections between multiple DiT blocks w"
+  },
+  {
+   "id": "2501.16380",
+   "fig": 2,
+   "page": 5,
+   "png": "2501.16380_fig2.png",
+   "w": 1362,
+   "h": 687,
+   "bbox": [
+    6,
+    59.0,
+    606.0,
+    314.2
+   ],
+   "caption": "Figure 2. The pipeline of the UDiTQC framework: (a) Quantum circuit are encoded as two-dimentional tensors, then embedding into high-dimensional continuous tensor space. (b) Condit"
+  },
+  {
+   "id": "2506.01666",
+   "fig": 1,
+   "page": 3,
+   "png": "2506.01666_fig1.png",
+   "w": 1422,
+   "h": 810,
+   "bbox": [
+    6,
+    0,
+    589.3,
+    320.5
+   ],
+   "caption": "FIG. 1. Multimodal quantum circuit synthesis pipeline scheme. a) An input circuit is first tokenized and then embedded into two separate modes, from which the forward and backward "
+  },
+  {
+   "id": "2506.01666",
+   "fig": 2,
+   "page": 4,
+   "png": "2506.01666_fig2.png",
+   "w": 1422,
+   "h": 591,
+   "bbox": [
+    6,
+    0,
+    589.3,
+    242.1
+   ],
+   "caption": "FIG. 2. Noise schedules and loss weighting. a) Averaged Hamming distance between an initial token h 0 and the decoded embedding of h t over the diffusion time t. Dashed lines repre"
+  },
+  {
+   "id": "2505.20863",
+   "fig": 1,
+   "page": 3,
+   "png": "2505.20863_fig1.png",
+   "w": 1438,
+   "h": 505,
+   "bbox": [
+    6,
+    0,
+    606.0,
+    235.5
+   ],
+   "caption": "Fig. 1. Overview of our diffusion-based PQC synthesis pipeline, inspired by [1] (a) Circuit Encoding: A circuit is converted into a tensor by concatenating the embeddings of discre"
+  },
+  {
+   "id": "2505.20863",
+   "fig": 2,
+   "page": 4,
+   "png": "2505.20863_fig2.png",
+   "w": 708,
+   "h": 779,
+   "bbox": [
+    306.0,
+    0,
+    569.0,
+    332.0
+   ],
+   "caption": "Fig. 2. Comparison of fidelity distributions and evaluation metrics for two different gate sets: gs1 (top) and gs2 (middle) and generalization ability of our DM on 4 qubits for gs1"
+  },
+  {
+   "id": "2606.29636",
+   "fig": 1,
+   "page": 3,
+   "png": "2606.29636_fig1.png",
+   "w": 1422,
+   "h": 882,
+   "bbox": [
+    6,
+    0,
+    606.0,
+    346.7
+   ],
+   "caption": "FIG. 1. Schematic of heat-kernel diffusion for single-qubit gates. Local gates are represented as elements of SU(2) and visualised here through their action on the Bloch sphere. In"
+  },
+  {
+   "id": "2606.29636",
+   "fig": 2,
+   "page": 5,
+   "png": "2606.29636_fig2.png",
+   "w": 1422,
+   "h": 1374,
+   "bbox": [
+    6,
+    0,
+    606.0,
+    524.4
+   ],
+   "caption": "FIG. 2. Overview of the skeleton-conditioned circuit synthesis pipeline. (a) Synthetic training data is constructed by pairing target Hamiltonian evolutions U ⋆ = exp(−iHT ) with c"
+  },
+  {
+   "id": "2604.24640",
+   "fig": 1,
+   "page": 3,
+   "png": "2604.24640_fig1.png",
+   "w": 1042,
+   "h": 1209,
+   "bbox": [
+    94.1,
+    0,
+    476.7,
+    508.5
+   ],
+   "caption": "Fig. 1 Overview of DiffQEC. (a) Illustration of the analogy between the forward denoising diffusion process and the progressive accumulation of errors in the surface code. (b) The "
+  },
+  {
+   "id": "2604.24640",
+   "fig": 2,
+   "page": 4,
+   "png": "2604.24640_fig2.png",
+   "w": 1041,
+   "h": 601,
+   "bbox": [
+    118.6,
+    0,
+    501.2,
+    289.8
+   ],
+   "caption": "Fig. 2 Architecture of DiffQEC. (a) Syndrome processor. A 3D syndrome volume is encoded through per-round spatial convolution and pooling, followed by temporal aggregation across r"
+  },
+  {
+   "id": "2610.25213",
+   "fig": 1,
+   "page": 4,
+   "png": "2610.25213_fig1.png",
+   "w": 1111,
+   "h": 536,
+   "bbox": [
+    102.0,
+    0,
+    510.0,
+    232.8
+   ],
+   "caption": "Figure 1: Overview of the inference process. The matrix M t and timestep t are input to the model, producing logits z t . The logits are passed through a sigmoid function and fed i"
+  },
+  {
+   "id": "2610.25213",
+   "fig": 2,
+   "page": 8,
+   "png": "2610.25213_fig2.png",
+   "w": 1111,
+   "h": 797,
+   "bbox": [
+    102.0,
+    0,
+    510.0,
+    325.5
+   ],
+   "caption": "Figure 2: Selected codes from Table 1 against the baselines. Each marker is one code, colored by its w chk . Circles are codes from this work, tagged with their row number in Table"
+  },
+  {
+   "id": "2310.05866",
+   "fig": 1,
+   "page": 1,
+   "png": "2310.05866_fig1.png",
+   "w": 691,
+   "h": 785,
+   "bbox": [
+    311.0,
+    288.9,
+    568.1,
+    588.9
+   ],
+   "caption": "Figure 1. Schematic of QuDDPM. The forward noisy process is implemented by a quantum scrambling circuit (QSC) in (a), while in the backward denoising process is achieved via measur"
+  },
+  {
+   "id": "2310.05866",
+   "fig": 2,
+   "page": 2,
+   "png": "2310.05866_fig2.png",
+   "w": 691,
+   "h": 339,
+   "bbox": [
+    48.0,
+    88.8,
+    305.1,
+    214.0
+   ],
+   "caption": "Figure 2. The training of QuDDPM at each step t = k. (k) Pairwise distance between states in generated ensemble ψ̃ i ∈ (k) S̃ k and true diffusion ensemble ψ j ∈ S k is measured an"
+  },
+  {
+   "id": "2401.07049",
+   "fig": 1,
+   "page": 1,
+   "png": "2401.07049_fig1.png",
+   "w": 680,
+   "h": 658,
+   "bbox": [
+    302.9,
+    188.3,
+    551.1,
+    427.6
+   ],
+   "caption": "Figure 1. Diffusion process (τ = 10) of models Q-Dense, QD- DPM [20], U-Net and Dense on MNIST digits. Samples from every second step are depicted."
+  },
+  {
+   "id": "2401.07049",
+   "fig": 2,
+   "page": 3,
+   "png": "2401.07049_fig2.png",
+   "w": 668,
+   "h": 681,
+   "bbox": [
+    44.1,
+    246.5,
+    292.4,
+    507.6
+   ],
+   "caption": "Figure 2. QU-Net architecture and quantum convolution, embed- ding a flattened slice into a dense quantum circuit."
+  },
+  {
+   "id": "2401.07039",
+   "fig": 2,
+   "page": 4,
+   "png": "2401.07039_fig2.png",
+   "w": 712,
+   "h": 1614,
+   "bbox": [
+    42.0,
+    0,
+    306.0,
+    624.2
+   ],
+   "caption": "Fig. 2 shows a framework of QGDM. It includes a forward process (or diffusion one) E(ρ t−1 , t) and a backward process (or denoising one) f Θ (ρ t , t) . E(ρ t−1 , t) takes an N -q"
+  },
+  {
+   "id": "2401.07039",
+   "fig": 2,
+   "page": 5,
+   "png": "2401.07039_fig2.png",
+   "w": 863,
+   "h": 341,
+   "bbox": [
+    42.0,
+    0,
+    357.6,
+    167.6
+   ],
+   "caption": "Fig. 2. The framework of the proposed Quantum Generative Diffusion Model (QGDM)."
+  },
+  {
+   "id": "2311.15444",
+   "fig": 1,
+   "page": 2,
+   "png": "2311.15444_fig1.png",
+   "w": 621,
+   "h": 486,
+   "bbox": [
+    296.1,
+    237.7,
+    528.3,
+    425.7
+   ],
+   "caption": "Figure 1: Example of a PQC layer ansatz for three qubits. The rotation gates contain clas- sical, trainable, parameters while the C-NOT gates create entanglement between the qubits"
+  },
+  {
+   "id": "2311.15444",
+   "fig": 2,
+   "page": 5,
+   "png": "2311.15444_fig2.png",
+   "w": 1260,
+   "h": 442,
+   "bbox": [
+    6,
+    0,
+    589.3,
+    285.7
+   ],
+   "caption": "Figure 2: Representation of the bottleneck (left) and reverse-bottleneck architectures (right) using m = 1. Each unitary transformation block in the image employs the layered struc"
+  },
+  {
+   "id": "2411.15973",
+   "fig": 1,
+   "page": 2,
+   "png": "2411.15973_fig1.png",
+   "w": 971,
+   "h": 744,
+   "bbox": [
+    128.8,
+    0,
+    486.6,
+    362.5
+   ],
+   "caption": "Fig. 1: Schematic overview of the proposed Entanglement Enhanced Quantum Diffusion Model (EEQDM). The circuit illustrates the key components of EE- QDM: (1) Amplitude encoding for "
+  },
+  {
+   "id": "2411.15973",
+   "fig": 2,
+   "page": 6,
+   "png": "2411.15973_fig2.png",
+   "w": 971,
+   "h": 690,
+   "bbox": [
+    128.8,
+    0,
+    486.6,
+    343.2
+   ],
+   "caption": "Fig. 2: Comparison of parameters in QDDM [6] and the proposed EEQDM as the number of qubits increases. The shaded area highlights the parameter reduction achieved by the new model."
+  },
+  {
+   "id": "2509.17569",
+   "fig": 1,
+   "page": 3,
+   "png": "2509.17569_fig1.png",
+   "w": 1422,
+   "h": 922,
+   "bbox": [
+    6,
+    0,
+    606.0,
+    361.1
+   ],
+   "caption": "FIG. 1. Model Schematic. (a) The forward diffusion process begins with a structured state distribution S j (0) (left-most Bloch sphere), here in the figure chosen as states distrib"
+  },
+  {
+   "id": "2509.17569",
+   "fig": 3,
+   "page": 5,
+   "png": "2509.17569_fig3.png",
+   "w": 693,
+   "h": 524,
+   "bbox": [
+    311.0,
+    467.5,
+    568.1,
+    667.0
+   ],
+   "caption": "FIG. 3. Polar Points Results. Bloch spheres (a)-(f) show the final output states at diffusion step t = 0. Each row corresponds to different data sets: diffusion (red), training (bl"
+  },
+  {
+   "id": "2505.22193",
+   "fig": 1,
+   "page": 4,
+   "png": "2505.22193_fig1.png",
+   "w": 609,
+   "h": 400,
+   "bbox": [
+    306.9,
+    0,
+    534.4,
+    222.2
+   ],
+   "caption": "Fig. 1 : Example of DMs for discrete data. An ini- tial data distribution q ( x 0 ) is transformed into a uniform categorical distribution π ( x 2 ) after T = 2 time steps. The for"
+  },
+  {
+   "id": "2505.22193",
+   "fig": 4,
+   "page": 8,
+   "png": "2505.22193_fig4.png",
+   "w": 609,
+   "h": 628,
+   "bbox": [
+    68.8,
+    215.1,
+    296.3,
+    461.1
+   ],
+   "caption": "Fig. 4 : Illustration of the model. Each pixel of an image sample represents an independent quantum stochastic walker moving on a cycle graph of 8 nodes that correspond to the gray"
+  },
+  {
+   "id": "2609.02186",
+   "fig": 1,
+   "page": 5,
+   "png": "2609.02186_fig1.png",
+   "w": 1191,
+   "h": 955,
+   "bbox": [
+    79.0,
+    0,
+    516.2,
+    422.9
+   ],
+   "caption": "Figure 1: Overview of the quantum flow matching (QFM) and quantum MeanFlow (QMF) models. We train both models on the MNIST dataset. A classical autoen- coder provides the data late"
+  },
+  {
+   "id": "2609.02186",
+   "fig": 2,
+   "page": 8,
+   "png": "2609.02186_fig2.png",
+   "w": 1192,
+   "h": 870,
+   "bbox": [
+    79.0,
+    0,
+    516.2,
+    391.4
+   ],
+   "caption": "Figure 2: Training and sampling pipeline. (a) Training procedure for the QFM and QMF models. Both models share the same classical backbone, with an autoencoder providing the data l"
+  },
+  {
+   "id": "2609.14019",
+   "fig": 1,
+   "page": 2,
+   "png": "2609.14019_fig1.png",
+   "w": 688,
+   "h": 578,
+   "bbox": [
+    48.4,
+    111.0,
+    304.2,
+    319.2
+   ],
+   "caption": "Fig. 1. CQFM. (a) Encoding: CSP components, the K most class-discriminative rFFT bins each, magnitudes forming a nonnegative 64-dim vector. (b) One flow step on six system qubits a"
+  },
+  {
+   "id": "2609.14019",
+   "fig": 2,
+   "page": 3,
+   "png": "2609.14019_fig2.png",
+   "w": 688,
+   "h": 622,
+   "bbox": [
+    48.4,
+    264.2,
+    304.2,
+    489.8
+   ],
+   "caption": "Fig. 2. (a) C2ST vs. label budget (mean ± 95% CI over 9 subjects × 5 seeds). Informative-prior transport approaches the data distribution as labels increase, while noise-initialize"
+  },
+  {
+   "id": "2508.08799",
+   "fig": 1,
+   "page": 2,
+   "png": "2508.08799_fig1.png",
+   "w": 585,
+   "h": 374,
+   "bbox": [
+    71.2,
+    0,
+    281.9,
+    188.2
+   ],
+   "caption": "FIG. 1. Road map for reverse quantum diffusion."
+  },
+  {
+   "id": "2508.08799",
+   "fig": 2,
+   "page": 7,
+   "png": "2508.08799_fig2.png",
+   "w": 691,
+   "h": 843,
+   "bbox": [
+    48.0,
+    0,
+    305.1,
+    358.3
+   ],
+   "caption": "FIG. 2. Single qubit example with T = 3, γ = 1, dt = 0.01. (a) Training-state ensemble E ψ = {|ψ⟩⟨ψ| : ψ ∼ p(ψ)} with |ψ⟩ = (|0⟩ + |δψ⟩)/normalization, where |δψ⟩ = α 0 |0⟩ + α 1 |"
+  },
+  {
+   "id": "2602.03405",
+   "fig": 1,
+   "page": 9,
+   "png": "2602.03405_fig1.png",
+   "w": 1310,
+   "h": 361,
+   "bbox": [
+    6,
+    119.2,
+    606.0,
+    263.3
+   ],
+   "caption": "Figure 1: The parameterized quantum circuit used in our Quantum Bottleneck. This struc- ture implements the optimal decomposition for arbitrary two-qubit entangling gates, char- ac"
+  },
+  {
+   "id": "2602.03405",
+   "fig": 3,
+   "page": 13,
+   "png": "2602.03405_fig3.png",
+   "w": 1310,
+   "h": 840,
+   "bbox": [
+    6,
+    0,
+    606.0,
+    379.3
+   ],
+   "caption": "Figure 3: Visualization of the single-qubit reduced state distribution on the Bloch sphere generated by our ANO-based ansatz. Each red point represents the state of the first qubit"
+  },
+  {
+   "id": "2603.00233",
+   "fig": 1,
+   "page": 4,
+   "png": "2603.00233_fig1.png",
+   "w": 1421,
+   "h": 823,
+   "bbox": [
+    6,
+    0,
+    606.0,
+    325.7
+   ],
+   "caption": "Figure 1: Overview of the proposed QGAN generator and training workflow for a 4 × 4-pixel grayscale image. (1) Noise Sampling: a multimodal latent distribution is formed by uniform"
+  },
+  {
+   "id": "2603.00233",
+   "fig": 3,
+   "page": 6,
+   "png": "2603.00233_fig3.png",
+   "w": 1422,
+   "h": 834,
+   "bbox": [
+    6,
+    405.9,
+    606.0,
+    723.6
+   ],
+   "caption": "Figure 3: QGAN samples for (a) MNIST, (b) Fashion-MNIST, and (c) SVHN. For (a) and (b), one image is shown for each of the 40 noise modes used by the large QGANs (64 layers). For e"
+  },
+  {
+   "id": "2609.23050",
+   "fig": 1,
+   "page": 3,
+   "png": "2609.23050_fig1.png",
+   "w": 702,
+   "h": 431,
+   "bbox": [
+    48.0,
+    0,
+    305.1,
+    218.5
+   ],
+   "caption": "FIG. 1. One sample at the level of wires, three rounds shown, qubit order [m 0 , m 1 , w 0 , w 1 , w 2 ]. The memory register (blue) is never measured and carries the dependence be"
+  },
+  {
+   "id": "2609.23050",
+   "fig": 2,
+   "page": 3,
+   "png": "2609.23050_fig2.png",
+   "w": 691,
+   "h": 500,
+   "bbox": [
+    311.0,
+    514.0,
+    568.1,
+    724.0
+   ],
+   "caption": "FIG. 2. The unitary of one round, U β = V β (W β ⊗ I), for n m = 2 and n w = 3, with one of the L w = 2 layers of W β and one of the L v = 5 layers of V β . Each layer applies lear"
+  },
+  {
+   "id": "2606.28483",
+   "fig": 1,
+   "page": 2,
+   "png": "2606.28483_fig1.png",
+   "w": 1423,
+   "h": 1014,
+   "bbox": [
+    6,
+    0,
+    606.0,
+    395.0
+   ],
+   "caption": "Figure 1. Train-on-classical deploy-on-quantum workflow. During training, data are encoded through a Fourier feature map and the model parameters are optimized classically in the l"
+  },
+  {
+   "id": "2606.28483",
+   "fig": 2,
+   "page": 5,
+   "png": "2606.28483_fig2.png",
+   "w": 1422,
+   "h": 1004,
+   "bbox": [
+    6,
+    0,
+    606.0,
+    391.4
+   ],
+   "caption": "Figure 2. Accuracy and scaling of the Monte Carlo estimator for estimating the cost function. (a) The top panel b θ (0 n | x), with p ref obtained from exact statevector simulation"
+  },
+  {
+   "id": "2503.02934",
+   "fig": 1,
+   "page": 3,
+   "png": "2503.02934_fig1.png",
+   "w": 1184,
+   "h": 905,
+   "bbox": [
+    80.4,
+    0,
+    514.9,
+    414.2
+   ],
+   "caption": "Figure 1: The method we use to train our quantum generative models. One first estimates a batch of expectation values {⟨Z a i ⟩} of Pauli Z words evaluated on the output distributi"
+  },
+  {
+   "id": "2503.02934",
+   "fig": 2,
+   "page": 6,
+   "png": "2503.02934_fig2.png",
+   "w": 1182,
+   "h": 360,
+   "bbox": [
+    80.4,
+    0,
+    514.9,
+    218.0
+   ],
+   "caption": "Figure 2: Parameterised IQP circuits consist of parameterised rotation gates whose gen- erators are tensor products of Pauli-X operators."
+  },
+  {
+   "id": "2509.09033",
+   "fig": 1,
+   "page": 2,
+   "png": "2509.09033_fig1.png",
+   "w": 1391,
+   "h": 1286,
+   "bbox": [
+    6,
+    0,
+    606.0,
+    490.4
+   ],
+   "caption": "Figure 1: Generative quantum advantage overview. (a) Generative AI enabled by quantum technology allows learning and sampling from distributions that are classically hard to sample"
+  },
+  {
+   "id": "2509.09033",
+   "fig": 2,
+   "page": 5,
+   "png": "2509.09033_fig2.png",
+   "w": 1391,
+   "h": 1441,
+   "bbox": [
+    6,
+    0,
+    606.0,
+    546.3
+   ],
+   "caption": "Figure 2: Training and inference on classically-hard-to-sample distributions. (a) A round of CZ gates on the device layout used for this experiment. There are 68 physical qubits on"
+  }
+ ]
+}
